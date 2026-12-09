@@ -5,14 +5,17 @@
 ```md
 title: we_already_run_surveys
 category: faq
-trigger: we already run surveys; how is this different from surveys; is this replacing surveys
-short_answer: In practice this could replace current surveys, but that is not really the main point. The point is better visibility through a richer feedback system.
-approved_answer: That makes sense. In practice, ViVo Pulse could replace a lot of a company's current survey activity, but that is more of a side benefit than the main point. The real aim is to give leadership better visibility into hidden friction, misalignment, execution risk, and signal loss through richer voice-led feedback. Longer term, the intention is not only internal feedback, but a broader platform for feedback from both inside the organization and from clients outside it.
-expand_if_asked: So the contrast is not simply survey versus no survey. It is about moving from narrow, periodic survey signals toward a broader feedback platform that gives leadership more useful truth.
-cta: If helpful, I can explain the difference in a bit more detail or point you to a short conversation with Polly.
+trigger: we already run surveys; how is this different from surveys; is this replacing surveys; is this a survey
+routing_question: Before answering, ask once: "Are you looking at this for HR, or for a deal or leadership decision?" Then give the matching answer. If they don't say, use the deal and leadership answer.
+short_answer_hr: It isn't a survey, but you get everything a survey gives you as a by-product - so it can replace your engagement and pulse surveys, without the chasing, and with a board-level action plan instead of a score.
+short_answer_deal_or_leadership: Surveys tell you the score. This tells you what's driving it.
+approved_answer_hr: ViVo Pulse is a diagnostic of how the organization actually runs, based on anonymous voice conversations with everyone in scope. It isn't a survey, but it produces survey-style data as a by-product, so it can replace your engagement and pulse surveys. Everyone takes part by talking for about 30 minutes at a time that suits them, there's no chasing responses or weeks of analysis for HR, and the output is a board-level action plan at 30, 90 and 180 days rather than a score.
+approved_answer_deal_or_leadership: Most companies already have some kind of survey. Surveys tell you the score; ViVo Pulse tells you what's driving it. It's a diagnostic of how the company actually runs, based on anonymous voice conversations with everyone in scope: who the business depends on, where knowledge sits, where decisions get stuck, and whether leadership really agrees. You do get survey-style data too, but that's a by-product, not the point.
+expand_if_asked: Never mix the two answers in one conversation.
+cta: If helpful, I can explain what the output looks like or point you to a short conversation with Polly.
 confidence_level: high
-source_owner: approved objections and reframes material
-last_updated: 2026-07-03
+source_owner: Polly Watt, December 2026
+last_updated: 2026-12-09
 ```
 
 ## Answer Unit

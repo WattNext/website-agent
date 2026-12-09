@@ -21,8 +21,8 @@ last_updated: 2026-07-02
 title: what_vivo_pulse_is_not
 category: product-explainer
 trigger: is this a survey; is this an hr tool; is this employee monitoring; is this generic ai analysis
-short_answer: ViVo Pulse should not be framed as a survey, an HR tool, an employee monitoring system, or a replacement for leadership judgment.
-approved_answer: ViVo Pulse is not an engagement survey, not a pulse survey, not an HR program, not an employee monitoring system, and not generic AI analysis. It is meant to help leadership understand organizational reality more clearly so they can make better decisions, not to automate judgment or reduce people to scores.
+short_answer: ViVo Pulse is not a survey, an employee monitoring system, or a replacement for leadership judgment. It does produce survey-style data as a by-product.
+approved_answer: ViVo Pulse is not a survey, not an employee monitoring system, and not generic AI analysis. It gives you survey-style data as a by-product - which is why HR teams can use it to replace engagement and pulse surveys - but the point is understanding what is driving the numbers. It is meant to help leadership understand organizational reality more clearly so they can make better decisions, not to automate judgment or reduce people to scores.
 expand_if_asked: That distinction matters because the value is not in gathering more surface sentiment. The value is in surfacing meaningful friction, misalignment, and signal loss that leaders may not be seeing clearly enough today.
 cta: If useful, I can explain how that differs from standard survey-based approaches.
 confidence_level: high
