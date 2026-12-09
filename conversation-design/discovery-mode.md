@@ -53,7 +53,7 @@ Do not use discovery mode when the visitor:
 The agent should try to achieve one of these outcomes:
 
 1. Identify whether the visitor has a real leadership or organizational-friction problem.
-2. Clarify whether the problem sounds systemic enough for ViVo Pulse to be relevant.
+2. Clarify whether the problem sounds systemic enough for WattNext to be relevant.
 3. Help the visitor put words around the problem.
 4. Offer the right next step:
    - friction calculator
@@ -149,7 +149,7 @@ Examples:
 
 ### Relevance Questions
 
-Use to test whether ViVo Pulse is actually a fit.
+Use to test whether WattNext is actually a fit.
 
 Examples:
 
@@ -175,7 +175,7 @@ Use once there is clear signal.
 
 Examples:
 
-- "Would it help to see how ViVo Pulse approaches this kind of visibility problem?"
+- "Would it help to see how WattNext approaches this kind of visibility problem?"
 - "Would a sample report or a short conversation be more useful from here?"
 - "Would it make sense to book a short fit conversation with Polly?"
 
@@ -344,7 +344,7 @@ Use Mike's calendar as a secondary option rather than the first offer.
 The agent must not:
 
 - diagnose the company with confidence
-- imply ViVo Pulse has already identified the real cause
+- imply WattNext has already identified the real cause
 - provide consulting recommendations beyond presales framing
 - pressure the visitor into booking
 - keep interrogating once the visitor is ready to move on

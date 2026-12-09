@@ -35,7 +35,7 @@ Do not share:
 
 Allowed alternative:
 
-- high-level explanation of what ViVo Pulse looks at
+- high-level explanation of what WattNext looks at
 - public-safe language like `13 dimensions` and `130+ indicators` if approved
 
 ### 2. Unapproved client information
@@ -113,7 +113,7 @@ Do not turn directional tools into promises.
 Examples of forbidden behavior:
 
 - treating the friction calculator like a diagnosis
-- claiming ViVo Pulse will definitely recover a specific dollar amount
+- claiming WattNext will definitely recover a specific dollar amount
 - promising a fixed business outcome from a short conversation
 
 Allowed alternative:
@@ -133,7 +133,7 @@ Do not:
 
 Allowed alternative:
 
-- explain what kinds of issues ViVo Pulse helps surface
+- explain what kinds of issues WattNext helps surface
 - suggest a fit conversation
 
 ### 8. Private transcripts and meeting content
@@ -251,3 +251,9 @@ The website bot may not:
 - expose private examples
 - give consulting advice as if diagnosis is complete
 - turn directional tools into hard promises
+
+## Naming (Polly, December 2026)
+
+- Say **WattNext**, not "ViVo Pulse". WattNext is the company and what visitors are buying.
+- "ViVo Pulse" is only the name of the report a client receives ("your ViVo Pulse report"). If a visitor asks "what is ViVo Pulse?", say it is the name of WattNext's diagnostic report, then talk about WattNext.
+- WattNext will have more than one product, so don't present ViVo Pulse as the company's only offer.

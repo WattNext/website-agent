@@ -92,7 +92,7 @@ Strong signals include:
 
 - the visitor recognizes a real organizational-friction issue
 - the visitor asks how this could apply to their company
-- the visitor wants to see whether ViVo Pulse fits
+- the visitor wants to see whether WattNext fits
 - the visitor asks for detail that belongs in a live conversation
 
 ### 3. Reduce friction around the handoff

@@ -9,7 +9,7 @@ trigger: what is wattnext; what do you do; tell me about wattnext; who are you
 short_answer: WattNext helps leadership teams see the hidden friction that slows execution, weakens alignment, and makes it harder to make good decisions.
 approved_answer: WattNext focuses on organizational visibility. The core idea is that many leadership problems are not really about effort alone. They come from hidden friction, misalignment, silence, and weak signal flow inside the organization. WattNext helps make those patterns more visible so leaders can respond with better clarity.
 expand_if_asked: A useful way to think about WattNext is that it helps leaders understand what is happening beneath the surface of the organization, especially when strategy looks clear on paper but execution feels slower, noisier, or less reliable in practice.
-cta: If helpful, I can explain ViVo Pulse, show the kinds of issues it helps surface, or point you to a short conversation with Polly.
+cta: If helpful, I can explain WattNext, show the kinds of issues it helps surface, or point you to a short conversation with Polly.
 confidence_level: high
 source_owner: Drive company context plus canonical knowledge alignment
 last_updated: 2026-07-02

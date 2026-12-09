@@ -24,7 +24,7 @@ trigger: why is strategy not translating into execution; execution gaps; why thi
 short_answer: Execution gaps usually happen when alignment is weaker in practice than it looks in meetings, decks, or plans.
 approved_answer: The gap between strategy and execution usually appears when priorities are interpreted differently across the organization, tradeoffs are not clear, ownership is blurred, or leaders are not getting the unfiltered reality back quickly enough. The result is that the strategy may sound agreed, but the actual operating behavior underneath it is inconsistent.
 expand_if_asked: This is one reason leadership teams can feel confident about direction while still seeing delays, rework, uneven follow-through, or decisions that keep getting escalated.
-cta: If helpful, I can explain how ViVo Pulse is designed to surface those gaps more clearly.
+cta: If helpful, I can explain how WattNext is designed to surface those gaps more clearly.
 confidence_level: high
 source_owner: canonical knowledge shortlist
 last_updated: 2026-07-02

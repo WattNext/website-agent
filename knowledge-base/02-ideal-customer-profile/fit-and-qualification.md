@@ -7,7 +7,7 @@ title: primary_buyer_high_level
 category: ideal-customer-profile
 trigger: who is the buyer; who usually owns this; who would this be for internally
 short_answer: The most natural first buyer is usually the CEO or an equivalent senior leader with responsibility for organizational performance and decision quality.
-approved_answer: The clearest first buyer is usually the CEO, because the issues ViVo Pulse speaks to are often cross-functional and tied to leadership visibility, alignment, and decision quality.[...]
+approved_answer: The clearest first buyer is usually the CEO, because the issues WattNext speaks to are often cross-functional and tied to leadership visibility, alignment, and decision quality.[...]
 expand_if_asked: The reason is simple: the value is strongest when someone can act on a clearer view of organizational friction across the system, not only within one isolated function.
 cta: If helpful, I can outline the strongest fit signals or the types of companies that are lower priority.
 confidence_level: medium

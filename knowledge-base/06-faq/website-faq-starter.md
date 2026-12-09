@@ -9,8 +9,8 @@ trigger: we already run surveys; how is this different from surveys; is this rep
 routing_question: Before answering, ask once: "Are you looking at this for HR, or for a deal or leadership decision?" Then give the matching answer. If they don't say, use the deal and leadership answer.
 short_answer_hr: It isn't a survey, but you get everything a survey gives you as a by-product - so it can replace your engagement and pulse surveys, without the chasing, and with a board-level action plan instead of a score.
 short_answer_deal_or_leadership: Surveys tell you the score. This tells you what's driving it.
-approved_answer_hr: ViVo Pulse is a diagnostic of how the organization actually runs, based on anonymous voice conversations with everyone in scope. It isn't a survey, but it produces survey-style data as a by-product, so it can replace your engagement and pulse surveys. Everyone takes part by talking for about 30 minutes at a time that suits them, there's no chasing responses or weeks of analysis for HR, and the output is a board-level action plan at 30, 90 and 180 days rather than a score.
-approved_answer_deal_or_leadership: Most companies already have some kind of survey. Surveys tell you the score; ViVo Pulse tells you what's driving it. It's a diagnostic of how the company actually runs, based on anonymous voice conversations with everyone in scope: who the business depends on, where knowledge sits, where decisions get stuck, and whether leadership really agrees. You do get survey-style data too, but that's a by-product, not the point.
+approved_answer_hr: WattNext is a diagnostic of how the organization actually runs, based on anonymous voice conversations with everyone in scope. It isn't a survey, but it produces survey-style data as a by-product, so it can replace your engagement and pulse surveys. Everyone takes part by talking for about 30 minutes at a time that suits them, there's no chasing responses or weeks of analysis for HR, and the output is a board-level action plan at 30, 90 and 180 days rather than a score.
+approved_answer_deal_or_leadership: Most companies already have some kind of survey. Surveys tell you the score; WattNext tells you what's driving it. It's a diagnostic of how the company actually runs, based on anonymous voice conversations with everyone in scope: who the business depends on, where knowledge sits, where decisions get stuck, and whether leadership really agrees. You do get survey-style data too, but that's a by-product, not the point.
 expand_if_asked: Never mix the two answers in one conversation.
 cta: If helpful, I can explain what the output looks like or point you to a short conversation with Polly.
 confidence_level: high
@@ -39,7 +39,7 @@ last_updated: 2026-07-03
 title: how_is_this_different_from_consulting
 category: faq
 trigger: how is this different from consulting; is this consulting; is this leadership coaching
-short_answer: The first difference is that ViVo Pulse is designed to create clearer organizational visibility before jumping into advice.
+short_answer: The first difference is that WattNext is designed to create clearer organizational visibility before jumping into advice.
 approved_answer: A simple way to say it is that this is not generic consulting dressed up as AI. The value starts with making hidden organizational friction more visible, so leadership has a clearer basis for discussion and decision-making. That is different from arriving with a standard consulting recommendation before the underlying pattern is fully visible.
 expand_if_asked: There may be consulting-style conversations later, but the website bot should not position the offer as a full advisory engagement by default.
 cta: If helpful, I can explain the product side, the output side, or the next-step conversation.
