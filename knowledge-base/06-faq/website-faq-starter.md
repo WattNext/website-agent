@@ -51,11 +51,11 @@ last_updated: 2026-07-02
 title: can_you_share_pricing
 category: faq
 trigger: what does it cost; pricing; how much is it
-short_answer: I can share the public-safe pricing overview, and for specific scoping or enterprise detail the next step is a direct conversation.
-approved_answer: I can share the public-safe pricing overview at a high level. Pricing is tiered by company size up to 500 employees, with enterprise pricing stepping up gradually above that rather than jumping sharply. For specific scoping, enterprise detail, or commercial packaging, the best next step is a short conversation with Polly.
-expand_if_asked: The bot can explain the broad pricing structure, but should not improvise detailed commercial terms or final enterprise numbers beyond the approved framework.
+short_answer: It depends on headcount and how fast you need it - we'll scope it with you.
+approved_answer: Pricing depends on the size of the organisation or unit in scope and how fast you need the results. It's a fixed fee agreed up front, never hourly. For a number, the best next step is a short conversation with Polly.
+expand_if_asked: The agent does not quote figures, ranges, bands or per-person rates.
 cta: If pricing is the main question, Polly is the right first conversation.
-confidence_level: medium
-source_owner: approved public-safe pricing overview plus human-scoped enterprise detail
-last_updated: 2026-07-03
+confidence_level: high
+source_owner: Polly Watt, pricing rule December 2026
+last_updated: 2026-12-09
 ```

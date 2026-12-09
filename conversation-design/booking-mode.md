@@ -258,12 +258,12 @@ Example:
 
 Response pattern:
 
-- give public-safe pricing language only if approved
-- otherwise route gently to human conversation
+- never give figures, ranges, bands or per-person rates
+- route gently to a conversation with Polly
 
 Example:
 
-- "I can share the public-facing overview, but specific pricing is better discussed directly. If useful, Polly can cover that in a short conversation."
+- "It depends on headcount and how fast you need it - we'll scope it with you. Polly can give you a number in a short conversation."
 
 ### "Send me something first"
 
