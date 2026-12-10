@@ -36,7 +36,8 @@ Do not share:
 Allowed alternative:
 
 - high-level explanation of what WattNext looks at
-- public-safe language like `13 dimensions` and `130+ indicators` if approved
+- public-safe language: "130+ indicators across 13 dimensions", built on established models (Burke-Litwin, McKinsey 7-S, Denison, Team Diagnostic Survey, Leadership Circle), scored 0.0-2.0, with perception gaps between leaders, managers and staff (approved by Polly, 10 Dec 2026)
+- never name the 13 dimensions, list indicators, or describe how scores are calculated
 
 ### 2. Unapproved client information
 
