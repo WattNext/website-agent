@@ -67,7 +67,7 @@ The agent should try to achieve one of these outcomes:
 
 Offer these in this order:
 
-- Polly first: [20 min with Polly](https://calendar.notion.so/meet/polly-qv19aj1lo8/20-min)
+- Polly first: [20 min with Polly](https://cal.com/polly-watt-vpq7gj/open-meeting)
 - Mike second: [20 min with Mike](https://calendly.com/mikevos/20min)
 
 Polly should be the default booking option unless there is a clear reason to route differently.

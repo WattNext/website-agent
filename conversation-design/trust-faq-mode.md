@@ -272,7 +272,7 @@ When the bot offers a meeting, it should default to Polly first.
 
 Primary booking link:
 
-- Polly: [20 min](https://calendar.notion.so/meet/polly-qv19aj1lo8/20-min)
+- Polly: [20 min](https://cal.com/polly-watt-vpq7gj/open-meeting)
 
 Secondary booking link:
 
